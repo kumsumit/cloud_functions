@@ -20,7 +20,7 @@ void resetFirebaseCoreMocks() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
   // Rest Firebase core apps & instance.
-  // TODO(Salakar): Is this an API core could provide for testing, e.g. Firebase.reset().
+  Firebase.delegatePackingProperty = null;
   MethodChannelFirebase.appInstances = {};
   MethodChannelFirebase.isCoreInitialized = false;
   FirebasePlatform.instance = MethodChannelFirebase();
